@@ -1,0 +1,308 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "Lab P03 REST API",
+    "collectionId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+    "dateExported": "2026-12-07T16:30:15.521Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "b127ec05-4038-4032-b26f-134bd95ed58f",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "H1 create category",
+            "url": "http://localhost:3000/categories",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"name\": \"Webcam\"}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "2cf32ad1-9cc1-45b4-bc8f-0648c1eb09a8",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "H2 create product",
+            "url": "http://localhost:3000/products",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"name\": \"C920\", \"price\": 2490, \"stock\": 5, \"category_id\": 8}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "5e7ace61-cd64-4f0f-885a-d9444908babb",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "H3 list products",
+            "url": "http://localhost:3000/products",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": []
+        },
+        {
+            "_id": "9bfa86e5-d45f-4c48-b624-e00c98204cc1",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "H4 update price",
+            "url": "http://localhost:3000/products/8",
+            "method": "PATCH",
+            "sortNum": 40000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"price\": 2290}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "4e4bd303-d9ae-437c-beea-00ec3d07f59f",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "H5 stock in",
+            "url": "http://localhost:3000/products/8/stock",
+            "method": "PATCH",
+            "sortNum": 50000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"quantity\": 10}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "29a7ad05-33c5-4e12-8463-d9bbaa87a52c",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "H6 stock out",
+            "url": "http://localhost:3000/products/8/stock",
+            "method": "PATCH",
+            "sortNum": 60000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"quantity\": -3}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "9d2abc80-7642-4bb8-a36b-2903d1ebe17c",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "H7 category summary",
+            "url": "http://localhost:3000/categories/summary",
+            "method": "GET",
+            "sortNum": 70000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": []
+        },
+        {
+            "_id": "15ee2a94-95d8-4bcd-aba9-493ef8579372",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "H8 delete product",
+            "url": "http://localhost:3000/products/8",
+            "method": "DELETE",
+            "sortNum": 80000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": []
+        },
+        {
+            "_id": "cf714e22-4d0f-456b-b3bb-f456fd62d7eb",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "N1 negative price",
+            "url": "http://localhost:3000/products",
+            "method": "POST",
+            "sortNum": 90000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"name\": \"Bad\", \"price\": -500, \"stock\": 1, \"category_id\": 1}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "9bc3c0c2-574b-4a02-9510-0e519b40c03b",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "N2 empty name",
+            "url": "http://localhost:3000/products",
+            "method": "POST",
+            "sortNum": 100000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"name\": \"\", \"price\": 100, \"stock\": 1, \"category_id\": 1}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "98656b04-2a2e-4b63-b65b-0924f0ad46d7",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "N3a get missing id",
+            "url": "http://localhost:3000/products/999",
+            "method": "GET",
+            "sortNum": 110000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": []
+        },
+        {
+            "_id": "c55d48d4-f906-449c-ad7b-56e05d51adc0",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "N3b update missing id",
+            "url": "http://localhost:3000/products/999",
+            "method": "PATCH",
+            "sortNum": 120000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"price\": 1}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "154b3ad5-5f65-4cc8-a73f-8061bd5d71a4",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "N3c delete missing id",
+            "url": "http://localhost:3000/products/999",
+            "method": "DELETE",
+            "sortNum": 130000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": []
+        },
+        {
+            "_id": "0b6b8a51-aeee-4e9f-8df8-5f667d827b80",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "N3d stock missing id",
+            "url": "http://localhost:3000/products/999/stock",
+            "method": "PATCH",
+            "sortNum": 140000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"quantity\": 1}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "d256a120-a5ff-488c-a4f1-d2fcd0ec9ef6",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "N4a stock before",
+            "url": "http://localhost:3000/products/5",
+            "method": "GET",
+            "sortNum": 150000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": []
+        },
+        {
+            "_id": "fecc974e-1f85-4ea4-a233-425b7d5762c9",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "N4b stock below zero",
+            "url": "http://localhost:3000/products/5/stock",
+            "method": "PATCH",
+            "sortNum": 160000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"quantity\": -10}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "d31cdc84-2976-47e5-aab7-d29b62f7f2a6",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "N4c stock after",
+            "url": "http://localhost:3000/products/5",
+            "method": "GET",
+            "sortNum": 170000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": []
+        },
+        {
+            "_id": "11d9935d-f11d-4fca-a032-8a8705f8347d",
+            "colId": "464d8f32-96c7-4da2-8151-5d3471f6873d",
+            "containerId": "",
+            "name": "N5 extra field isAdmin",
+            "url": "http://localhost:3000/products",
+            "method": "POST",
+            "sortNum": 180000,
+            "created": "2026-12-07T16:30:15.521Z",
+            "modified": "2026-12-07T16:30:15.521Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"name\": \"Hack\", \"price\": 100, \"stock\": 1, \"category_id\": 1, \"isAdmin\": true}"
+                ],
+                "form": []
+            }
+        }
+    ],
+    "settings": {
+        "options": {
+            "baseUrl": "https://localhost:3000/"
+        }
+    }
+}
